@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+-<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 60px; background: #1e1e1e; color: #fff; }
+        input, button { padding: 10px 15px; font-size: 16px; margin: 5px; border-radius: 5px; border: none; }
+        button { background: #2ea44f; color: white; cursor: pointer; }
+        #result { margin-top: 25px; font-size: 18px; line-height: 1.8; }
+    </style>
+</head>
+<body>
+    <h1>== AGE CALCULATOR ==</h1>
+    <input type="number" id="age" placeholder="Enter your age">
+    <button onclick="calculate()">Calculate</button>
+    <div id="result"></div>
+
+    <script>
+        function calculate() {
+            let age = document.getElementById("age").value;
+            let months = age * 12;
+            let days = age * 365;
+            let hours = days * 24;
+            document.getElementById("result").innerHTML =
+                "Age in months is: " + months + " months<br>" +
+                "Age in days is: " + days + " days<br>" +
+                "Age in hours is: " + hours + " hours";
+        }
+    // </script>
+</body>
+</html>
