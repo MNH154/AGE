@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Age Calculator</title>
+    <title>Calcolatore di Età</title>
     <style>
         body { font-family: Arial, sans-serif; text-align: center; margin-top: 60px; background: #1e1e1e; color: #fff; }
         input, button { padding: 10px 15px; font-size: 16px; margin: 5px; border-radius: 5px; border: none; }
@@ -12,9 +12,9 @@
     </style>
 </head>
 <body>
-    <h1>== AGE CALCULATOR ==</h1>
-    <input type="number" id="age" placeholder="Enter your age">
-    <button onclick="calculate()">Calculate</button>
+    <h1>== CALCOLATORE DI ETÀ ==</h1>
+    <input type="number" id="age" placeholder="Inserisci la tua età">
+    <button onclick="calculate()">Calcola</button>
     <div id="result"></div>
 
     <script>
@@ -24,9 +24,9 @@
             let days = age * 365;
             let hours = days * 24;
             document.getElementById("result").innerHTML =
-                "Age in months is: " + months + " months<br>" +
-                "Age in days is: " + days + " days<br>" +
-                "Age in hours is: " + hours + " hours";
+                "L'età in mesi è: " + months + " mesi<br>" +
+                "L'età in giorni è: " + days + " giorni<br>" +
+                "L'età in ore è: " + hours + " ore";
         }
     </script>
 </body>
